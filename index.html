@@ -602,6 +602,9 @@ function show(name){document.querySelectorAll('.screen').forEach(s=>s.classList.
 
 document.getElementById('count-display').textContent=G.total;
 drawWheel(0);
+
+// 追蹤遊戲開啟次數
+fetch('https://script.google.com/macros/s/AKfycbzfT8yepTs4gw8Vjws7gUrUNxtrYsUA4dxCyTuceLrYBVl78LZy02IwLCpNJnqM-eUgyQ/exec?action=log&game_id=water-quiz-game&game_name=%E6%B0%B4%E8%B3%87%E6%BA%90%E7%AE%A1%E7%90%86%E7%AD%96%E7%95%A5%E8%AA%B2%E5%BE%8C%E5%A4%A7%E6%8C%91%E6%88%B0&category=%E6%B0%B4%E8%B3%87%E6%BA%90%E9%81%8A%E6%88%B2').catch(function(){});
 </script>
 </body>
 </html>
